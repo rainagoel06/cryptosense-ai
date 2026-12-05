@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    @apply bg-ink text-text font-body h-full overflow-hidden;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply bg-surface border border-line rounded-2xl p-6 md:p-7;
+  }
+  .eyebrow {
+    @apply text-[11.5px] uppercase tracking-wide text-muted font-semibold;
+  }
+  .chg-up {
+    @apply text-bull;
+  }
+  .chg-down {
+    @apply text-bear;
+  }
+  .tag {
+    @apply text-[10.5px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wide;
+  }
+  .tag-bull {
+    @apply bg-bull/10 text-bull;
+  }
+  .tag-bear {
+    @apply bg-bear/10 text-bear;
+  }
+  .tag-muted {
+    @apply bg-surface2 text-muted;
+  }
+}
+
+.pulse-bar {
+  width: 2.5px;
+  border-radius: 2px;
+}
+
+.skel {
+  background: linear-gradient(90deg, #182029, #1d2630, #182029);
+  background-size: 200% 100%;
+}
